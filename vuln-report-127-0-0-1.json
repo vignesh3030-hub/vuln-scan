@@ -1,0 +1,19 @@
+{
+  "target": "127.0.0.1",
+  "ip": "127.0.0.1",
+  "timestamp": "2026-06-13 19:49:43",
+  "vulnerabilities": [
+    {
+      "type": "open_port",
+      "severity": "CRITICAL",
+      "note": "Port 445/SMB open \u2014 SMB \u2014 EternalBlue risk; disable SMBv1",
+      "detail": ""
+    },
+    {
+      "type": "open_port",
+      "severity": "HIGH",
+      "note": "Port 135/MSRPC open \u2014 MS-RPC \u2014 exposed RPC endpoint mapper",
+      "detail": ""
+    }
+  ]
+}

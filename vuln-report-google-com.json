@@ -1,0 +1,55 @@
+{
+  "target": "google.com",
+  "ip": "142.250.183.174",
+  "timestamp": "2026-06-13 19:53:20",
+  "vulnerabilities": [
+    {
+      "type": "missing_header",
+      "severity": "HIGH",
+      "note": "HSTS missing \u2014 SSL stripping attack possible",
+      "detail": "Header: Strict-Transport-Security = "
+    },
+    {
+      "type": "open_port",
+      "severity": "MEDIUM",
+      "note": "Port 80/HTTP open \u2014 HTTP \u2014 plaintext, ensure HTTPS redirect",
+      "detail": "HTTP/1.0 200 OK\r\nContent-Type: text/html; charset=ISO-8859-1\r\nContent-Security-P"
+    },
+    {
+      "type": "missing_header",
+      "severity": "MEDIUM",
+      "note": "CSP missing \u2014 XSS risk increased",
+      "detail": "Header: Content-Security-Policy = "
+    },
+    {
+      "type": "risky_header",
+      "severity": "MEDIUM",
+      "note": "Server header exposes software version info",
+      "detail": "Header: Server = gws"
+    },
+    {
+      "type": "open_port",
+      "severity": "LOW",
+      "note": "Port 443/HTTPS open \u2014 HTTPS \u2014 check TLS version and certificate",
+      "detail": ""
+    },
+    {
+      "type": "missing_header",
+      "severity": "LOW",
+      "note": "X-Content-Type-Options missing \u2014 MIME-sniffing risk",
+      "detail": "Header: X-Content-Type-Options = "
+    },
+    {
+      "type": "missing_header",
+      "severity": "LOW",
+      "note": "Referrer-Policy missing \u2014 URL leakage possible",
+      "detail": "Header: Referrer-Policy = "
+    },
+    {
+      "type": "missing_header",
+      "severity": "LOW",
+      "note": "Permissions-Policy missing \u2014 browser feature controls absent",
+      "detail": "Header: Permissions-Policy = "
+    }
+  ]
+}

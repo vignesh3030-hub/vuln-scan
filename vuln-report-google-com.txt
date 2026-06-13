@@ -1,0 +1,28 @@
+============================================================
+VULNERABILITY SCAN REPORT
+Target    : google.com
+Timestamp : 2026-06-13 19:53:20
+Findings  : 8
+============================================================
+
+CRITICAL=0  HIGH=1  MEDIUM=3  LOW=4
+
+[HIGH] HSTS missing — SSL stripping attack possible
+       Header: Strict-Transport-Security = 
+[MEDIUM] Port 80/HTTP open — HTTP — plaintext, ensure HTTPS redirect
+       HTTP/1.0 200 OK
+Content-Type: text/html; charset=ISO-8859-1
+Content-Security-P
+[MEDIUM] CSP missing — XSS risk increased
+       Header: Content-Security-Policy = 
+[MEDIUM] Server header exposes software version info
+       Header: Server = gws
+[LOW] Port 443/HTTPS open — HTTPS — check TLS version and certificate
+[LOW] X-Content-Type-Options missing — MIME-sniffing risk
+       Header: X-Content-Type-Options = 
+[LOW] Referrer-Policy missing — URL leakage possible
+       Header: Referrer-Policy = 
+[LOW] Permissions-Policy missing — browser feature controls absent
+       Header: Permissions-Policy = 
+
+============================================================

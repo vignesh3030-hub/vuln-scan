@@ -1,0 +1,13 @@
+============================================================
+VULNERABILITY SCAN REPORT
+Target    : 127.0.0.1
+Timestamp : 2026-06-13 19:49:43
+Findings  : 2
+============================================================
+
+CRITICAL=1  HIGH=1  MEDIUM=0  LOW=0
+
+[CRITICAL] Port 445/SMB open — SMB — EternalBlue risk; disable SMBv1
+[HIGH] Port 135/MSRPC open — MS-RPC — exposed RPC endpoint mapper
+
+============================================================

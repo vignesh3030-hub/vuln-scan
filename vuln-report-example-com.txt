@@ -1,0 +1,19 @@
+============================================================
+VULNERABILITY SCAN REPORT
+Target    : example.com
+Timestamp : 2026-06-13 19:40:23
+Findings  : 2
+============================================================
+
+CRITICAL=0  HIGH=0  MEDIUM=1  LOW=1
+
+[MEDIUM] Port 8080/HTTP-Alt open — HTTP alternate — admin panel?
+       HTTP/1.1 403 Forbidden
+Date: Sat, 13 Jun 2026 14:10:15 GMT
+Content-Type: text/
+[LOW] Port 8443/HTTPS-Alt open — HTTPS alternate port
+       HTTP/1.1 400 Bad Request
+Server: cloudflare
+Date: Sat, 13 Jun 2026 14:10:15 GM
+
+============================================================
